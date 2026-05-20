@@ -1,0 +1,40 @@
+div {
+    height: 100px;
+    width: 100%;
+    background-color: pink;
+}
+
+
+#navbar{
+    height: 60px;
+    width: 100% ;
+    background-color:black;
+    border-width: 5px;
+    border-style: solid;
+    border-color: white;
+    
+
+}
+a{
+    color: white;
+}
+
+button{
+    background-color: orange;
+    font-weight: bold;
+}
+
+
+input{
+    background-color: rgb(233, 230, 230);
+    color: white;
+    
+}
+
+#logo{
+    color: orange;
+}
+
+a{
+    margin-right: 200px;
+}

@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+h1{
+    text-align: center;
+    color: black;
+}
+
+p{
+    text-transform: capitalize;
+}
+
+
+#fontfamily{
+   font-family: fantasy;
+} 
+
+/* p2{
+    font-family: fantasy;
+} */
+/* in above you want p2 tev kiva #fontfamily tev donihi chalel */
+
+
+
+
+#outer{
+    font-size: 25px;
+}
+
+#inner{
+    font-size: 10px;
+}
